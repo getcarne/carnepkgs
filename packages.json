@@ -16,6 +16,25 @@
     "web": "https://github.com/getcarne/concarne"
   },
   {
+    "name": "flatdb",
+    "url": "https://github.com/getcarne/flatdb",
+    "method": "git",
+    "tags": [
+      "wal",
+      "db",
+      "database",
+      "document",
+      "rdbms",
+      "kv",
+      "graph",
+      "vector",
+      "columnar"
+    ],
+    "description": "A collection of WAL-based flat stores",
+    "license": "MIT",
+    "web": "https://github.com/getcarne/flatdb"
+  },
+  {
     "name": "flysystem",
     "url": "https://github.com/getcarne/flysystem",
     "method": "git",
